@@ -10,8 +10,8 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"github.com/Anant430/microservices/internal/db"
-	"github.com/Anant430/microservices/internal/model"
+	"github.com/anant5578/microservices/internal/db"
+	"github.com/anant5578/microservices/internal/model"
 )
 
 // Handler holds shared resources (e.g., DB client)

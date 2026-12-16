@@ -6,12 +6,12 @@ import (
 	"net/http"
 	"time"
 
-	// "github.com/Anant430/microservices/api"
-	"github.com/Anant430/microservices/configs"
-	"github.com/Anant430/microservices/internal/capture"
-	"github.com/Anant430/microservices/internal/db"
-	"github.com/Anant430/microservices/internal/handler"
-	"github.com/Anant430/microservices/internal/storage"
+	// "github.com/anant5578/microservices/api"
+	"github.com/anant5578/microservices/configs"
+	"github.com/anant5578/microservices/internal/capture"
+	"github.com/anant5578/microservices/internal/db"
+	"github.com/anant5578/microservices/internal/handler"
+	"github.com/anant5578/microservices/internal/storage"
 	"github.com/gorilla/mux"
 )
 

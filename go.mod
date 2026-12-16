@@ -1,4 +1,4 @@
-module github.com/Anant430/microservices
+module github.com/anant5578/microservices
 
 go 1.24.3
 

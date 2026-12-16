@@ -5,7 +5,7 @@ import (
 	// "log"
 	"time"
 
-	"github.com/Anant430/microservices/internal/model"
+	"github.com/anant5578/microservices/internal/model"
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
 )

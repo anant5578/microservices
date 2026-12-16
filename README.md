@@ -69,7 +69,7 @@ flowchart LR
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anant430/microservices.git
+   git clone https://github.com/anant5578/microservices.git
    cd microservices
    ```
 
@@ -329,5 +329,5 @@ Before deploying to a production environment, address the following gaps present
 
 ## Maintainer
 
-- **Anant430** — [GitHub Profile](https://github.com/anant430)
-- **Repository**: [github.com/anant430/microservices](https://github.com/anant430/microservices)
+- **anant5578** — [GitHub Profile](https://github.com/anant5578)
+- **Repository**: [github.com/anant5578/microservices](https://github.com/anant5578/microservices)
